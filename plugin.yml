@@ -1,0 +1,12 @@
+name: FunAuction
+version: 1.0.0
+main: com.funauction.AuctionPlugin
+api-version: '1.21'
+softdepend: [Vault]
+authors: [You]
+description: Auction plugin inspired by FunTime (/ah)
+
+commands:
+  ah:
+    description: Открыть аукцион или выставить предмет
+    usage: /ah [sell <цена> | search <запрос>]
